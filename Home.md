@@ -1,6 +1,6 @@
-# Welcome to the generator-alfresco wiki!
+# Welcome to the Alfresco yeoman generator project!
 
-The [Alfresco](http://alfresco.com) generator for [Yeoman](http://yeoman.io) can generate an Alfresco development project based off of the [all-in-one archetype](https://artifacts.alfresco.com/nexus/content/repositories/alfresco-docs/alfresco-sdk-aggregator/latest/archetypes/alfresco-allinone-archetype/index.html) which is part of the [Alfresco SDK](https://artifacts.alfresco.com/nexus/content/repositories/alfresco-docs/alfresco-sdk-aggregator/latest/index.html) 2.0 and above. As such, it targets Alfresco 5.0 and above.
+The [Alfresco](http://alfresco.com) generator for [Yeoman](http://yeoman.io) can generate an Alfresco development project based off of the [all-in-one archetype](https://artifacts.alfresco.com/nexus/content/repositories/alfresco-docs/alfresco-sdk-aggregator/latest/archetypes/alfresco-allinone-archetype/index.html), which is part of the [Alfresco SDK](https://artifacts.alfresco.com/nexus/content/repositories/alfresco-docs/alfresco-sdk-aggregator/latest/index.html), version 2.0 and above. As such, it targets Alfresco 5.0 and above.
 
 Once we have the generator published to the npm repo you will be able to install it like this:
 
@@ -27,7 +27,14 @@ Once you have yeoman and generator-alfresco installed:
 
     yo alfresco
 
-This will walk you through a series of questions that should help you create an Alfresco all-in-one project.
+will walk you through a series of questions and then, based on your answers, generate an Alfresco all-in-one project.
+
+## Sub-generators
+
+* [[amp]]
+* [[repo-action]]
+* [[behavior]]
+* [[webscript]]
 
 * [[Design]]
-* [[HowToAddAnAmp]]
+* [[How To Add An Amp]]
