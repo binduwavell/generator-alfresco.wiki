@@ -6,7 +6,7 @@ Once we have the generator published to the npm repo you will be able to install
 
     npm install generator-alfresco -g
 
-As that step has not been completed you'll have to follow the developer setup steps:
+As that step has not been completed, you'll have to follow the developer setup steps:
 
     # if you are on a mac and you don't have homebrew
     ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
