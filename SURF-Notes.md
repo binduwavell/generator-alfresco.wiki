@@ -1,0 +1,2 @@
+Things to validate:
+[ ] In [[SURF Templates]] regions specify a scope. My understanding from [here](http://docs.alfresco.com/5.1/concepts/surf-templates-regions.html) is that this scope really defines where the configuration for the region is located. In theory we could have config defined globally, in the template and in the page and then use the scope specifier to decide which scope to use.
