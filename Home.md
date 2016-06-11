@@ -1,6 +1,6 @@
 # Welcome to the Yeoman generator for Alfresco project!
 
-The [Alfresco](http://alfresco.com) generator for [Yeoman](http://yeoman.io) can generate an Alfresco development project based off of the [all-in-one archetype](https://artifacts.alfresco.com/nexus/content/repositories/alfresco-docs/alfresco-sdk-aggregator/latest/archetypes/alfresco-allinone-archetype/index.html), which is part of the [Alfresco SDK](https://artifacts.alfresco.com/nexus/content/repositories/alfresco-docs/alfresco-sdk-aggregator/latest/index.html), version 2.0 and above. As such, it targets Alfresco 5.0 and above.
+The [Yeoman](http://yeoman.io) generator for [Alfresco](http://alfresco.com) can generate an Alfresco development project based off of the [all-in-one archetype](http://docs.alfresco.com/5.1/concepts/alfresco-sdk-archetypes-aio.html), which is part of the [Alfresco SDK](http://docs.alfresco.com/5.1/concepts/alfresco-sdk-intro.html), version 2.0 and above. As such, it targets Alfresco 5.0 and above.
 
 ## Sub-generators
 
