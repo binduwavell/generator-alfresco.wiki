@@ -17,4 +17,4 @@ The [Alfresco](http://alfresco.com) generator for [Yeoman](http://yeoman.io) can
 ## Additional documentation
 
 * [[Design]]
-* [[Beginners Guide - Share and SURF]]
+* [[Beginners Guide to Share and SURF]]
