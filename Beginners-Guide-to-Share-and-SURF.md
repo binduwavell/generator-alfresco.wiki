@@ -16,6 +16,17 @@ Using SURF config files, we can define any number of remote systems, and the mec
 
 Share includes default configurations for reaching the Alfresco repository as a remote system. It also includes, many pre-canned domain objects, WebScripts, templates and configuration files. All of these items together provide a feature packed web application for content management.
 
+<!-- Add comments about Share Widgets and Aikau -->
+
+In addition Share adds a [[forms engine|Share Forms]] (???validate that this part of Share rather than SURF) that is used to present properties when creating and editing content. It is also used to define search forms among other things.
+
+There are a number of ways to change and extend Share. Of course you can update and add to the files in place in the Share WAR file. If you ever need to update Share and re-apply your customizations, this approach will be both time-consuming and error-prone. A better alternative is to use the (web-)extensions folders either in the WAR or under tomcat/shared. For both of these approaches, we have historically packaged our customizations into an [AMP][amp] file.
+
+The emerging best practice is to package our customizations into [JAR][simple-packaging] files. And to use [SURF extension modules][surf-extension-modules] to describe the components, webscripts and configurations we wish to apply. We can enable/disable these extensions at runtime. We can even use evaluators to enable/disable based on certain conditions dynamically (e.g. only apply for users in certain groups.) We have more control over the load order of extensions which can help with predictability. We are also able to target our customizations more precisely so that we don't have to copy-paste as many OOTB files. This is a huge deal as it reduces the number of files that have to be reviewed whenever we are upgrading our systems.
+
+[amp]: http://docs.alfresco.com/community/concepts/dev-extensions-packaging-techniques-amps.html
 [share]: http://docs.alfresco.com/5.1/concepts/dev-extensions-share.html
+[simple-packaging]: http://docs.alfresco.com/community/concepts/dev-extensions-packaging-techniques-jar-files.html
 [spring-mvc]: http://www.tutorialspoint.com/spring/spring_web_mvc_framework.htm
 [surf]: http://docs.alfresco.com/5.1/concepts/surf-fwork-intro.html
+[surf-extension-modules]: http://docs.alfresco.com/community/concepts/dev-extensions-share-surf-extension-modules.html
