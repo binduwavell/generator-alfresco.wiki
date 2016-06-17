@@ -31,3 +31,27 @@ The emerging best practice is to package our customizations into [JAR][simple-pa
 [spring-mvc]: http://www.tutorialspoint.com/spring/spring_web_mvc_framework.htm
 [surf]: http://docs.alfresco.com/5.1/concepts/surf-fwork-intro.html
 [surf-extension-modules]: http://docs.alfresco.com/community/concepts/dev-extensions-share-surf-extension-modules.html
+
+
+
+***
+### COMMENTS FROM DAVE DRAPER (I wasn't sure where to put these Bindu!)
+
+I think it's going to be tricky to try and summarize Surf as an entity if you expect it to be a completely rational implementation. It has a very unusual history (which I won't go into) but suffice to say there were some ideas that were added by employees that have long since left Alfresco (before I even joined) that just don't make a lot of sense and aren't implemented properly. Part of the problem is that we've (Alfresco Engineers) have never had the opportunity to go back and fix or remove some of the more crazy stuff because all that has really been important is in making sure that it continued to support Alfresco Share (and it not being part of the main Alfresco code base for such a long time didn't help).
+
+Basically there is a golden path through Surf that provides some really great things - and I would recommend that you try to focus on those things... yes, you can define your own Surf objects and configure different configuration paths and view modes and renderers - but frankly, why would you want to? In some ways this is what Aikau has attempted to do - to simply hide away the complexities and let Surf do the stuff that it does really well.
+
+In my opinion the region/component model has never worked brilliantly - I remember being surprised at the inability to nest them. I've also never managed to get the any benefit out of trying to use scoping to try and get different behaviours out of templates/regions, etc. 
+
+The core capabilities I think to focus on are WebScripts (in particular the most useful thing would be a single resource outlining how to use all the in-built objects for getting things like arguments/request parameters/object properties and to explain how they can work in different contexts). 
+
+Other things that are useful are the URI templates for page matching as well as the authentication and security capabilities. The forms engine part of Share rather than Surf but it builds on the basic Surf XML configuration model. 
+
+It might also be useful to look at some of the ways in which you can reconfigure key beans (such as the "dependency.aggregator" and "css.data.image.handler" to exclude files from compression and LESS processing and the "css.theme.handler" for configuring an external Node server for LESS compression). 
+
+Describing how to switch between debug and production modes via config might be useful as well. 
+
+I'm not sure if these comments are helpful or not - apologies for just dumping them here!
+
+
+
