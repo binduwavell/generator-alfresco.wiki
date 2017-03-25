@@ -2,7 +2,7 @@ The Yeoman generator for Alfresco (generator-alfresco) requires Node 4.0 or abov
 
 Given that Suse 12.0 includes Node 4.x in their default repo we are now moving to requiring Node 4.0 or above as no other supported platform has a lower version that we can use. Generally speaking a modern version of Node should be used. This is for both security and performance reasons.
 
-In the short term we are having issues with Node 7.x so we suggest using a version of Node 6.x but will support 5.x and 4.x and we perform tests for these versions of Node with our Travis-CI setup.
+Following is a summary of Node support provided by operating systems on Alfresco's Supported Platforms lists for each version of Alfresco the generator supports:
 
 ## Alfresco 5.0
 - Red Hat Enterprise Linux 6.5 - Must install
@@ -18,6 +18,8 @@ In the short term we are having issues with Node 7.x so we suggest using a versi
 - Ubuntu 14.04 LTS - Node JS 0.10.25
 - Suse 12.0 - Node JS 4
 - Oracle Solaris 11.2 - Must install
+
+If you currently have a version of Node that is less than 4.0, you will need to install a newer version. If you have to install anyway, why not go with the latest and greatest?
 
 ## Installing Node
 - https://nodejs.org/en/download/package-manager/
